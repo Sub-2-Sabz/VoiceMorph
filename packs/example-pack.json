@@ -1,0 +1,12 @@
+{
+  "name": "Warm Narrator",
+  "emoji": "🎙️",
+  "tagline": "Example custom pack",
+  "pitch": -2.5,
+  "formant": -1.5,
+  "low_db": 4,
+  "high_db": -1,
+  "reverb_mix": 0.08,
+  "reverb_size": 0.35,
+  "gate_db": -50
+}
