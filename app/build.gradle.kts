@@ -17,7 +17,7 @@ android {
         // Two ABIs keep the APK small and cover every current phone.
         ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") }
         externalNativeBuild {
-            cmake { arguments += listOf("-DANDROID_STL=c++_static") }
+            cmake { arguments += listOf("-DANDROID_STL=c++_shared") }
         }
     }
 
