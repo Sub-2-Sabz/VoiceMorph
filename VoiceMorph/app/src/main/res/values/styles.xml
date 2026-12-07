@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0E1014</color>
+    <color name="ic_launcher_bg">#7C5CFF</color>
+
+    <style name="Theme.VoiceMorph" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:colorAccent">#7C5CFF</item>
+        <item name="android:colorControlActivated">#7C5CFF</item>
+        <item name="android:colorControlNormal">#3A4050</item>
+    </style>
+</resources>
