@@ -15,7 +15,7 @@ jobs:
       - name: DSP tests (host build of the same vm_dsp.h the app uses)
         run: |
           pip install numpy
-          tools/dsp_test/run.sh
+          bash tools/dsp_test/run.sh
 
       - uses: actions/setup-java@v4
         with:
